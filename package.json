@@ -1,0 +1,17 @@
+{
+  "name": "midi-to-wav-converter",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@tonejs/midi": "^2.0.28",
+    "argparse": "^2.0.1",
+    "soundfont-player": "^0.12.0",
+    "web-audio-api": "^0.2.2"
+  }
+}
