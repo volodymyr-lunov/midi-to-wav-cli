@@ -1,1 +1,3 @@
 node_modules
+.claude/memory/
+__pycache__/
